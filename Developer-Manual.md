@@ -36,3 +36,8 @@ Steps to connect InfusionSoft to your application
 
 
 - ## XML-RPC
+1. Data
+1.1 findByField(). Example
+`infusionsoft->data()->findByField('Company', 10 , 0, 'Company', 'Test company name' , ['AccountId','Company'])`
+1.2 add(). Example
+`infusionsoft->data()->add('Company', ['Company'=>'Test company name'])`
