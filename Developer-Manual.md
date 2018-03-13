@@ -28,11 +28,24 @@ Steps to connect InfusionSoft to your application
 1. Appointment
 2. Contact
 - ### Methods
-addWithDupCheck
-- ### addWithDupCheck(). Example
+## addWithDupCheck()
+- ### addWithDupCheck() example
 `$contact = array('FirstName' => 'Victor', 'LastName' => 'Burgos', 'Email' => 'victorburgos@sampledomain.com');`
 
 `$cid = $infusionsoft->contacts->addWithDupCheck($contact, 'Email');`
+
+## findByEmail()
+Retrieves an array with all contacts with the given email address. This searches the Email, Email 2, and Email 3 fields
++ email: string **(required)**
+    * The email address to search with
++ selectedFields: array **(required)**
+    * The contact fields you would like returned
+### findByEmail() example
+`$selectedFields = array("Id");`
+
+`$email = 'johndoe@testdomain.com';`
+
+`$cid = $infusionsoft->contacts->findByEmail($email, $selectedFields);`
 
 3. Custom Field
 4. Order
