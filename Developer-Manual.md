@@ -27,6 +27,13 @@ Steps to connect InfusionSoft to your application
 - ## REST API
 1. Appointment
 2. Contact
+- ### Methods
+addWithDupCheck
+- ### addWithDupCheck(). Example
+`$contact = array('FirstName' => 'Victor', 'LastName' => 'Burgos', 'Email' => 'victorburgos@sampledomain.com');`
+
+`$cid = $infusionsoft->contacts->addWithDupCheck($contact, 'Email');`
+
 3. Custom Field
 4. Order
 5.  Product
