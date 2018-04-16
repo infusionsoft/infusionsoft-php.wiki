@@ -1,6 +1,6 @@
 # Rest API (Work in Progress)
 
-The Rest API Classes are based on [Jenssegers Model Class](https://github.com/jenssegers/laravel-model) which is then based on [Laravel's Eloquent Model](http://laravel.com/docs/eloquent)
+The Rest API Classes are based on [Jenssegers Model Class](https://github.com/jenssegers/laravel-model) which is then based on [Laravel's Eloquent Model](http://laravel.com/docs/eloquent). Some methods are 
 
 ## Available Methods
 
@@ -17,6 +17,7 @@ The Rest API Classes are based on [Jenssegers Model Class](https://github.com/je
 * toArray()
 * toJson()
 * where($key, $value)
+* with($optionalProperties)
 
 ## Example Usage
 
@@ -37,6 +38,7 @@ The Rest API Classes are based on [Jenssegers Model Class](https://github.com/je
 
 ### first()
 `$contact = $infusionsoft()->contacts()->first();`
+
 `$contact = $infusionsoft()->contacts()->where('family_name', 'Name')->first();`
 
 ### get()
@@ -60,6 +62,10 @@ The Rest API Classes are based on [Jenssegers Model Class](https://github.com/je
 ### where()
 `$contacts = $infusionsoft()->contacts()->where('family_name', 'Name')->get();`
 
+### with()
+`$contacts = $infusionsoft()->contacts()->with('custom_fields')->all();`
+
+`$contacts = $infusionsoft()->contacts()->with(['custom_fields', 'social_accounts'])->all();`
 
 
 
